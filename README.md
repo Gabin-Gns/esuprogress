@@ -154,4 +154,4 @@ Projet pédagogique réalisé dans le cadre de la première année de BTS SIO à
 
 BTS SIO · Option SLAM
 
-[GitHub](https://github.com/Gabin-Gns) · [LinkedIn](https://www.linkedin.com/in/gabin-genais/)
+[GitHub](https://github.com/Gabin-Gns) · [LinkedIn](https://www.linkedin.com/in/gabingenais/)
